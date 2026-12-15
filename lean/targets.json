@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e402efc210c21ce306da138485e018e8a4bc9eb1433d08e03e486771f13f534e",
-      "source": {
-        "revision": "2b72f225cfaaf1932a025303e5d8d2e9b91fac59",
-        "path": "README.md",
-        "sha256": "0512d1aafd161821d2c904f15f5901fb729e1616d9c89d5231ccd9ca9e2da098",
-        "authors": [
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 3, last display of the proof of Theorem 1.5, page 5",
-        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
-      },
       "reading": {
         "en": {
           "statement": "For a covering four-wise union family in which any triple misses at least three points, the minimum degree is at most $\\frac74(1-\\sqrt{7/32})2^n/32$ and strictly below $0.932\\,2^n/32$.",
@@ -36,7 +23,44 @@
           "title": "三重并集缺口较大时的改进度界",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Downward closure preserves all the deficit properties and only raises degrees. Apply the Fourier bound to the closure, the density input, and the monotonicity of the resulting function on the applicable density interval.",
+        "correspondence": {
+          "conclusion": "Downward closure preserves all the deficit properties and only raises degrees. Apply the Fourier bound to the closure, the density input, and the monotonicity of the resulting function on the applicable density interval.",
+          "correspondence": "Downward closure preserves all the deficit properties and only raises degrees. Apply the Fourier bound to the closure, the density input, and the monotonicity of the resulting function on the applicable density interval.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "Downward closure preserves all the deficit properties and only raises degrees. Apply the Fourier bound to the closure, the density input, and the monotonicity of the resulting function on the applicable density interval.",
+          "reviewer": "site-review-iepGXw0RxbjDUhwtA3obBtoBtoZB7_xB-tBPBfs-DfY",
+          "scope": "Section 3, last display of the proof of Theorem 1.5, page 5",
+          "source_statement": "Downward closure preserves all the deficit properties and only raises degrees. Apply the Fourier bound to the closure, the density input, and the monotonicity of the resulting function on the applicable density interval."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "1486b7aa6af39d7f7bf152815977fa64e5c58d05ef041077f500967c98be6443",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c4c655759f2f1be201ae26e8a6d32b1c357b8426bcded11043e7dd4f5f1d1669"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-2b72f225cfaaf1932a025303e5d8d2e9b91fac59",
+        "reviewer": "site-review-iepGXw0RxbjDUhwtA3obBtoBtoZB7_xB-tBPBfs-DfY",
+        "source_sha256": "0512d1aafd161821d2c904f15f5901fb729e1616d9c89d5231ccd9ca9e2da098",
+        "target_digest": "e402efc210c21ce306da138485e018e8a4bc9eb1433d08e03e486771f13f534e"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 3, last display of the proof of Theorem 1.5, page 5",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+        "revision": "2b72f225cfaaf1932a025303e5d8d2e9b91fac59",
+        "sha256": "0512d1aafd161821d2c904f15f5901fb729e1616d9c89d5231ccd9ca9e2da098"
+      },
+      "state": "ready",
+      "target_digest": "e402efc210c21ce306da138485e018e8a4bc9eb1433d08e03e486771f13f534e"
     }
   }
 }
