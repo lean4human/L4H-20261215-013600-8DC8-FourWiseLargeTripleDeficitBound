@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DC8-FourWiseLargeTripleDeficitBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e402efc210c21ce306da138485e018e8a4bc9eb1433d08e03e486771f13f534e",
+      "source": {
+        "revision": "2b72f225cfaaf1932a025303e5d8d2e9b91fac59",
+        "path": "README.md",
+        "sha256": "0512d1aafd161821d2c904f15f5901fb729e1616d9c89d5231ccd9ca9e2da098",
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 3, last display of the proof of Theorem 1.5, page 5",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a covering four-wise union family in which any triple misses at least three points, the minimum degree is at most $\\frac74(1-\\sqrt{7/32})2^n/32$ and strictly below $0.932\\,2^n/32$.",
+          "title": "The improved degree bound for a large triple deficit",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "若覆盖的四重并集族满足任意三重并集至少遗漏三点，则其最小度至多为 $\\frac74(1-\\sqrt{7/32})2^n/32$，且严格小于 $0.932\\,2^n/32$。",
+          "title": "三重并集缺口较大时的改进度界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
