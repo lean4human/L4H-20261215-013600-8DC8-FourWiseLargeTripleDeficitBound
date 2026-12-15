@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Covering and the triple condition force at least six points. Thus the original scale with exponent n minus five is unrestricted by truncation.",
+      "clause": "source-result",
+      "conclusion": "The target includes the exact radical coefficient and the strict decimal estimate, with the decimal represented by an exact rational.",
+      "definitions": "The family degree is its membership count. A lower bound on the union deficit means the corresponding tuple union leaves that many points.",
+      "dependencies": "The triple-deficit size bound gives density at most seven over sixty-four, within the interval where the Fourier estimate increases.",
+      "hypotheses": "The family is covering and four-wise union, and every triple leaves at least three points. Downward closure preserves these premises.",
+      "nonvacuity": "The family of all singletons on six points covers the ground set and satisfies both union conditions.",
+      "quantifiers": "For every positive ground-set size and eligible family, the same vertex is required to satisfy both upper bounds.",
+      "scope_and_credit": "The final display of the proof of Theorem one dot five supplies both bounds in this regime.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c4c655759f2f1be201ae26e8a6d32b1c357b8426bcded11043e7dd4f5f1d1669",
+  "repository": "lean4human/L4H-20261215-013600-8DC8-FourWiseLargeTripleDeficitBound",
+  "reviewer_operation": "site-review-iepGXw0RxbjDUhwtA3obBtoBtoZB7_xB-tBPBfs-DfY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 3, last display of the proof of Theorem 1.5, page 5 against the frozen source and its definitions. Taking downward closure preserves the two union restrictions and can only increase degrees. The bound then follows at density at most seven over sixty-four.",
+  "source_digest": "0512d1aafd161821d2c904f15f5901fb729e1616d9c89d5231ccd9ca9e2da098",
+  "target_id": "proposition"
+}
